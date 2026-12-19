@@ -1,0 +1,30 @@
+name: PharmaDriver
+options:
+  bundleIdPrefix: com.pharmatrack
+  deploymentTarget:
+    iOS: "15.0"
+settings:
+  MARKETING_VERSION: "1.0"
+  CURRENT_PROJECT_VERSION: "1"
+targets:
+  PharmaDriver:
+    type: application
+    platform: iOS
+    sources:
+      - PharmaDriver
+    info:
+      path: PharmaDriver/Info.plist
+      properties:
+        CFBundleDisplayName: "متتبع الصيادلة"
+        UILaunchScreen: {}
+        UIBackgroundModes:
+          - location
+          - fetch
+        NSLocationWhenInUseUsageDescription: "نحتاج إلى موقعك لتتبع خط السير أثناء الوردية."
+        NSLocationAlwaysAndWhenInUseUsageDescription: "نحتاج إلى موقعك في الخلفية لضمان استمرار التتبع حتى مع قفل الشاشة."
+        NSCameraUsageDescription: "نحتاج إلى الكاميرا لتصوير خط السير وإرساله للمدير."
+    settings:
+      base:
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
+        CODE_SIGN_IDENTITY: ""
